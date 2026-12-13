@@ -3,41 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ucha Pipia — Backend Software Engineer specializing in Java, Spring Boot and Node.js.">
+  <meta name="description" content="">
   <meta name="theme-color" content="#0b1018">
-  <title>Ucha Pipia — Backend Software Engineer</title>
+  <title>Online Resume</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#top">Ucha Pipia</a>
+  <a class="brand" href="#top" id="brand"></a>
   <nav class="navlinks"><a href="#about">About</a><a href="#experience-section">Experience</a><a href="#skills-section">Skills</a><a href="#projects-section">Projects</a><a href="#contact">Contact</a></nav>
-  <a class="cv" href="./cv/Ucha-Pipia-CV.pdf" target="_blank" rel="noopener">DOWNLOAD CV ↗</a>
+  <a class="cv" id="cv-download" target="_blank" rel="noopener">DOWNLOAD CV ↗</a>
 </div></header>
 <main id="top">
 <div class="wrap">
   <div class="hero">
     <div class="hero-copy">
-      <div class="eyebrow">Software Engineer · <span id="location">Tbilisi, Georgia</span></div>
-      <h1 id="name">Ucha Pipia</h1>
-      <div class="role" id="headline">Backend Software Engineer | Java | Spring Boot | Node.js</div>
-      <p class="intro">I build backend services and practical software systems, with experience across APIs, microservices, cloud infrastructure and AI-powered products.</p>
-      <div class="hero-actions"><a class="button" id="email-link" href="mailto:upipi19@freeuni.edu.ge">Get in touch</a><a class="textlink" href="./cv/Ucha-Pipia-CV.pdf" target="_blank" rel="noopener">View my CV ↗</a></div>
+      <div class="eyebrow"><span id="headline-label"></span> · <span id="location"></span></div>
+      <h1 id="name"></h1>
+      <div class="role" id="headline"></div>
+      <p class="intro" id="intro"></p>
+      <div class="hero-actions"><a class="button" id="email-link">Get in touch</a><a class="textlink" id="cv-view" target="_blank" rel="noopener">View my CV ↗</a></div>
     </div>
     <div class="portrait-wrap"><img class="portrait" src="./assets/ucha-portrait.jpg" alt="Portrait of Ucha Pipia"></div>
   </div>
-  <div class="meta"><span><strong>3+ YEARS</strong> EXPERIENCE</span><span><strong>JAVA</strong> & NODE.JS</span><span><strong>ICPC</strong> WORLD FINALS</span><span id="email"></span></div>
+  <div class="meta" id="meta"></div>
 </div>
-<section id="about"><div class="wrap"><div class="section-title"><span class="label">01</span><h2>About</h2></div><p class="about">I'm a backend-focused software engineer experienced in developing and maintaining production systems across different domains. My main tools are Java, Spring Boot and Node.js. I also work with frontend technologies, cloud infrastructure and deployment workflows. I enjoy solving engineering problems, designing reliable services and understanding how systems fit together.</p></div></section>
+<section id="about"><div class="wrap"><div class="section-title"><span class="label">01</span><h2>About</h2></div><p class="about" id="about-text"></p></div></section>
 <section id="experience-section"><div class="wrap"><div class="section-title"><span class="label">02</span><h2>Experience</h2></div><div id="experience"></div></div></section>
 <section id="skills-section"><div class="wrap"><div class="section-title"><span class="label">03</span><h2>Skills</h2></div><div class="skills" id="skills"></div></div></section>
 <section id="projects-section"><div class="wrap"><div class="section-title"><span class="label">04</span><h2>Selected projects</h2></div><div class="projects" id="projects"></div></div></section>
 <section><div class="wrap"><div class="section-title"><span class="label">05</span><h2>Achievement</h2></div><div id="achievement"></div></div></section>
 <section><div class="wrap"><div class="section-title"><span class="label">06</span><h2>Education</h2></div><div class="education" id="education"></div></div></section>
-<div class="contact" id="contact"><div class="wrap"><div class="eyebrow">CONTACT</div><h2>Let's work together.</h2><p>I'm open to interesting engineering challenges and opportunities. Feel free to reach out.</p><a class="button" id="email-link-footer" href="mailto:upipi19@freeuni.edu.ge">upipi19@freeuni.edu.ge</a></div></div>
-<p id="load-error" class="wrap" hidden>Resume data could not be loaded. Please check that data/resume.json exists.</p>
+<div class="contact" id="contact"><div class="wrap"><div class="eyebrow">CONTACT</div><h2>Let's work together.</h2><p id="contact-text"></p><div class="contact-details"><a class="button" id="email-link-footer"></a><a class="button" id="phone-link"></a></div></div></div>
+<p id="load-error" class="wrap" hidden>Resume data could not be loaded.</p>
 </main>
-<footer><div class="wrap foot"><span>© 2026 Ucha Pipia</span><span>Tbilisi, Georgia</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap foot"><span id="copyright"></span><span id="footer-location"></span><a href="#top">Back to top ↑</a></div></footer>
 <script src="./app.js"></script>
 </body>
 </html>

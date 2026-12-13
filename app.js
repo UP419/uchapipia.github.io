@@ -1,20 +1,35 @@
 async function loadResume() {
-  const response = await fetch("./data/resume.json");
+  const [response, aboutResponse] = await Promise.all([
+    fetch("./data/resume.json"),
+    fetch("./data/about.md")
+  ]);
   if (!response.ok) throw new Error("Could not load resume.json");
-  const resume = await response.json();
+  if (!aboutResponse.ok) throw new Error("Could not load data/about.md");
+  const [resume, aboutText] = await Promise.all([response.json(), aboutResponse.text()]);
 
   const setText = (selector, value) => {
     const node = document.querySelector(selector);
     if (node) node.textContent = value || "";
   };
   const phoneLink = document.querySelector("#phone-link");
-  const firstHighlight = resume.experience?.find(job => job.highlights?.length)?.highlights[0] || "";
-  const roles = resume.experience?.map(job => job.position).filter(Boolean);
-  const about = resume.summary || resume.intro || [
-    resume.headline && `I'm a ${resume.headline}.`,
-    roles?.length && `My experience includes ${[...new Set(roles)].join(" and ")}.`,
-    firstHighlight
-  ].filter(Boolean).join(" ");
+  const aboutContainer = document.querySelector("#about-text");
+  aboutText.trim().split(/\n\s*\n/).forEach(block => {
+    const lines = block.split("\n").map(line => line.trim()).filter(Boolean);
+    if (!lines.length) return;
+    if (lines.every(line => line.startsWith("- "))) {
+      const list = document.createElement("ul");
+      lines.forEach(line => {
+        const item = document.createElement("li");
+        item.textContent = line.slice(2);
+        list.append(item);
+      });
+      aboutContainer.append(list);
+    } else {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = lines.join(" ");
+      aboutContainer.append(paragraph);
+    }
+  });
   const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
     "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
   }[ch]));
@@ -25,8 +40,6 @@ async function loadResume() {
   setText("#location", resume.location);
   setText("#email", resume.email);
   setText("#brand", resume.name);
-  setText("#intro", resume.intro || about);
-  setText("#about-text", about);
   setText("#contact-text", resume.contact_message || "");
   setText("#footer-location", resume.location);
   setText("#copyright", `© ${new Date().getFullYear()} ${resume.name}`);

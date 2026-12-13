@@ -1,0 +1,126 @@
+{
+  "name": "Ucha Pipia",
+  "headline": "Backend Software Engineer | Java | Spring Boot | Node.js",
+  "location": "Tbilisi, Georgia",
+  "phone": "+995 557 408 033",
+  "email": "upipi19@freeuni.edu.ge",
+  "links": {
+    "linkedin": "",
+    "github": ""
+  },
+  "experience": [
+    {
+      "company": "EPAM Systems (SAP)",
+      "period": "July 2025 - Present",
+      "position": "Software Engineer",
+      "highlights": [
+        "Designed and developed TermBridge, a backend application built from scratch with Java, Spring Boot, and PostgreSQL to automate data migration between SAP projects.",
+        "Implemented asynchronous processing with Java CompletableFuture to execute independent API requests concurrently and coordinate data retrieval and transfer across multiple services.",
+        "Develop and maintain production services using Java, Spring Boot, Node.js, PostgreSQL, REST, and GraphQL; troubleshoot issues and deliver new functionality.",
+        "Contribute to React frontend development, Kubernetes, and deployment/DevOps activities, and collaborate directly with clients on requirements and technical issues.",
+        "Conduct technical interviews for software engineering candidates, evaluating technical knowledge, problem-solving, and engineering skills."
+      ]
+    },
+    {
+      "company": "Theneo",
+      "period": "March 2024 - June 2025",
+      "position": "Software Engineer",
+      "highlights": [
+        "Contributed to an API documentation platform used by thousands of companies, working across backend and frontend development.",
+        "Developed backend services and product features with Node.js and MongoDB and frontend functionality with Next.js.",
+        "Introduced Redis caching to reduce repeated data retrieval and used Amazon CloudFront to improve image and video delivery; worked with AWS infrastructure.",
+        "Worked on RAG and AI-powered functionality, including an internal chatbot using ChatGPT, with Amazon DynamoDB used for chatbot-related data."
+      ]
+    },
+    {
+      "company": "AzRy",
+      "period": "December 2022 - February 2024",
+      "position": "Software Engineer",
+      "highlights": [
+        "Designed and implemented software for self-service terminals, gas stations, cash management, and customer loyalty systems using Java EE, Spring Boot, and React.",
+        "Built secure and reliable application functionality across backend and frontend components for production systems."
+      ]
+    },
+    {
+      "company": "Free University of Tbilisi",
+      "period": "March 2023 - August 2023",
+      "position": "Teaching Assistant - Nand2Tetris",
+      "highlights": [
+        "Guided students through computer systems fundamentals from logic gates to compiler construction, including HDL-based hardware design and Python implementations of compilers and emulators."
+      ]
+    }
+  ],
+  "skills": {
+    "Backend": [
+      "Java",
+      "Spring Boot",
+      "Node.js",
+      "REST APIs",
+      "GraphQL",
+      "Microservices"
+    ],
+    "Data & Messaging": [
+      "PostgreSQL",
+      "SQL",
+      "MongoDB",
+      "Redis",
+      "DynamoDB",
+      "Kafka"
+    ],
+    "Cloud & DevOps": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Git/GitHub"
+    ],
+    "Other": [
+      "JavaScript",
+      "Python",
+      "C/C++",
+      "React",
+      "Next.js",
+      "System Design",
+      "Distributed Systems",
+      "Data Structures & Algorithms"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Tbilisi State University",
+      "qualification": "Master of Computer Science",
+      "period": "2023 - 2025"
+    },
+    {
+      "institution": "Free University of Tbilisi",
+      "qualification": "Bachelor of Mathematics and Computer Science",
+      "period": "2019 - 2023"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "ICPC 2024 World Finals Finalist",
+      "description": "Qualified for and competed in the ICPC World Finals, demonstrating advanced algorithmic problem-solving and competitive programming skills."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Product Management System",
+      "description": "Built a microservices-based product and order management application with Spring Boot and Kafka, including inventory tracking and distributed messaging.",
+      "stack": [
+        "Spring Boot",
+        "Kafka",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Codemeet",
+      "description": "Built a technical interview platform combining video/audio calls with a collaborative code editor for real-time editing and execution using FastAPI, React, and Tailwind CSS.",
+      "stack": [
+        "FastAPI",
+        "React",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "source": "cv/Ucha-Pipia-CV.pdf"
+}
